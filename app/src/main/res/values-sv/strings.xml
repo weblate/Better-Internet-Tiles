@@ -13,7 +13,7 @@
     <string name="restart_app_summary">Prova att starta om appen om något verkar fel.</string>
     <string name="feedback_title">Synpunkter/felrapport</string>
     <string name="github_title">GitHub-arkiv</string>
-    <string name="xda_title">tråd på XDA Developers</string>
+    <string name="xda_title">Tråd på XDA Developers</string>
     <string name="settings">Inställningar</string>
     <string name="about">Om</string>
     <string name="shell_access_not_set_up">Du behöver root eller Shizuku för att växla den här panelrutan</string>
