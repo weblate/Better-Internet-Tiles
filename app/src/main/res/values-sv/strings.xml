@@ -56,6 +56,7 @@
     <string name="bluetooth_connect_description">Behörigheten ”Bluetoothanslutning” krävs för att läsa namnet på den anslutna Bluetooth-enheten.</string>
     <plurals name="used_for_tiles">
         <item quantity="one">Används för %1$s panelruta</item>
+        <item quantity="other">Används för %1$s panelrutor</item>
     </plurals>
     <string name="allow_root_access">Tillåt rootåtkomst</string>
     <string name="allow_root_access_description">Tillåt rootåtkomst för appen ”Better Internet Tiles” i din root-hanteringsapp (till exempel Magisk Manager)</string>
